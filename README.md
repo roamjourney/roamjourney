@@ -1,16 +1,16 @@
-## Hi there 👋
+# 🌍 Roam Journey | Expert Travel Guides & Destination Tips
 
-<!--
-**roamjourney/roamjourney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to the official GitHub profile of [Roam Journey](https://roamjourney.com/). We are a premier digital travel media platform dedicated to inspiring modern explorers.
 
-Here are some ideas to get you started:
+## 📍 Featured Travel Guides (Latest Updates)
+Explore our deep-dive itineraries and practical travel advice:
+*   🏛️ [Ultimate Washington D.C. Travel Guide](https://roamjourney.com/places-to-visit-in-washington-dc/) - Discover hidden gems in the US capital.
+*   🌴 [Best Things to do in Miami](https://roamjourney.com/best-things-to-do-in-miami/) - Your complete guide to Magic City.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About the Founder
+I am a professional travel content strategist and explorer. Through roamjourney.com, I share authentic experiences and researched guides to help you travel with confidence.
+
+---
+### 🔗 Connect with Roam Journey:
+- [Official Website](https://roamjourney.com/)
+- [LinkedIn Profile](https://www.linkedin.com/in/roamjourney/)
