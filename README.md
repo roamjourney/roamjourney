@@ -14,3 +14,4 @@ I am a professional travel content strategist and explorer. Through roamjourney.
 ### 🔗 Connect with Roam Journey:
 - [Official Website](https://roamjourney.com/)
 - [LinkedIn Profile](https://www.linkedin.com/in/roamjourney/)
+- [crunchbase Profile](https://www.crunchbase.com/organization/roam-journey)
