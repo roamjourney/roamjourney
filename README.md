@@ -1,14 +1,16 @@
-# 🌍 Roam Journey | Expert Travel Guides & Destination Tips
+# 🌍 Roam Journey | US Travel & Urban Exploration Authority
 
-Welcome to the official GitHub profile of [Roam Journey](https://roamjourney.com/). We are a premier digital travel media platform dedicated to inspiring modern explorers.
+Welcome to the official GitHub hub of **Roam Journey**, your premier source for expert-led travel guides and future-proof insights across the United States.
 
-## 📍 Featured Travel Guides (Latest Updates)
-Explore our deep-dive itineraries and practical travel advice:
-*   🏛️ [Ultimate Washington D.C. Travel Guide](https://roamjourney.com/places-to-visit-in-washington-dc/) - Discover hidden gems in the US capital.
-*   🌴 [Best Things to do in Miami](https://roamjourney.com/best-things-to-do-in-miami/) - Your complete guide to Magic City.
+### 🚀 Featured US Travel Resources (2025-2026):
+* [Roam Journey Official Site](https://roamjourney.com) - *Expert Travel Insights*
+* [Miami Coastal Exploration Guide](https://roamjourney.com/things-to-do-in-miami/) - *Best Spots for 2025*
+* [NYC Urban Discovery Insights](https://roamjourney.com/things-to-do-in-new-york/) - *Local Discovery Guide*
+* [Washington D.C. Cultural Guide](https://roamjourney.com/things-to-do-in-washington-dc/) - *Strategic Landmark Tours*
 
-## 🚀 About the Founder
-I am a professional travel content strategist and explorer. Through roamjourney.com, I share authentic experiences and researched guides to help you travel with confidence.
+---
+### 🛠 Digital Strategy & SEO
+We leverage data-driven content to bridge the gap between inspiration and search visibility for US travelers.
 
 ---
 ### 🔗 Connect with Roam Journey:
